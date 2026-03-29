@@ -1,0 +1,73 @@
+[
+  {
+    "id": "1774750355242",
+    "title": "Groceries",
+    "amount": 45.5,
+    "category": "Food",
+    "date": "2026-03-28"
+  },
+  {
+    "id": "1774750355243",
+    "title": "Chipotle",
+    "amount": 14.75,
+    "category": "Food",
+    "date": "2026-03-15"
+  },
+  {
+    "id": "1774750355244",
+    "title": "Uber Ride",
+    "amount": 22.3,
+    "category": "Transport",
+    "date": "2026-03-20"
+  },
+  {
+    "id": "1774750355245",
+    "title": "Gas",
+    "amount": 52.0,
+    "category": "Transport",
+    "date": "2026-02-18"
+  },
+  {
+    "id": "1774750355246",
+    "title": "Gym Membership",
+    "amount": 35,
+    "category": "Health",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "1774750355247",
+    "title": "Amazon Purchase",
+    "amount": 63.99,
+    "category": "Shopping",
+    "date": "2026-01-25"
+  },
+  {
+    "id": "1774750355248",
+    "title": "Coffee",
+    "amount": 5.25,
+    "category": "Food",
+    "date": "2026-01-30"
+  },
+  {
+    "id": "1774750355249",
+    "title": "Movie Ticket",
+    "amount": 16,
+    "category": "Entertainment",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "1774750355250",
+    "title": "Spotify Subscription",
+    "amount": 10.99,
+    "category": "Entertainment",
+    "date": "2026-02-01"
+  },
+  {
+    "id": "1774750355251",
+    "title": "Books",
+    "amount": 29.5,
+    "category": "Education",
+    "date": "2026-01-12"
+  }
+
+]
